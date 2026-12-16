@@ -5,7 +5,7 @@ The user (Simiyon Vinscent Samuel L) rejected v3: big empty gaps from "one secti
 ## Fixed facts
 - Sources of truth: `C:\projects\resume\resume.tex`, `docs/portfolio-v3-content.md` (the 16 chosen projects + extras), repo READMEs (`gh repo view blackscythe123/<repo>`, local clones under `C:\projects\`). Never invent metrics, testimonials, clients, dates. Mock UI text inside drawn fragments may be illustrative.
 - Photo: `public/me.webp` (800x800 PNG-derived, transparent edges possible; a young man in a white shirt and round glasses, outdoors). Alt: "Simiyon Vinscent Samuel".
-- Contact: email samsamuel234567@gmail.com, LinkedIn https://www.linkedin.com/in/simiyonvinscentsamuel/, GitHub https://github.com/blackscythe123, LeetCode https://leetcode.com/u/blackscythe123/. Never publish the phone number. Résumé: `resume.pdf`.
+- Contact: email hello@simiyon.dev, LinkedIn https://www.linkedin.com/in/simiyonvinscentsamuel/, GitHub https://github.com/blackscythe123, LeetCode https://leetcode.com/u/blackscythe123/. Never publish the phone number. Résumé: `resume.pdf`.
 - Screenshots (real Chrome): `public/work/*.webp`: qikskill (Kaushalam, 1180x1300), mcme, cc-portal, cihc, honeyledge, thamarai, peaceful, leetcode-card, chillz, clash (1440x900). No shots: FarmLedge (demo 404), Crime Intelligence System, FlashBook, Voxa, unfuck-android, GitHub profile platform: use drawn kit UI fragments (`public/parts/hackathons.html`, `open-source.html`, `platform.html` already contain good ones — reuse their markup) or styled text cards.
 
 ## Design system

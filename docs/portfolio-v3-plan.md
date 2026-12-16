@@ -6,7 +6,7 @@ Page: `public/index.html` (plain HTML; Next.js rewrites `/` to it). Parts are wr
 Line 1, the kind: software (`<html data-type="software">`, page-type software, site-kind software). A personal portfolio: the "product" is Simiyon's work.
 Line 2, the deal: hero `collage` · palette `cool-grey-cobalt` (a cool off-white ground and cobalt accent, the blue of a code editor's selection) · type `mona` (Mona Sans + Geist Mono) · radius `soft` · nav `nav-centre` · footer `footer-statement` · close `close-word` · rhythm `dark-band` · buttons `arrow` · mark `stack` · lit ground `sage` · moment `line-carries-colour` (on the dark band).
 
-Main action (word for word everywhere): **Download résumé** → `resume.pdf`. Second action: **Email Simiyon** → `mailto:samsamuel234567@gmail.com`.
+Main action (word for word everywhere): **Download résumé** → `resume.pdf`. Second action: **Email Simiyon** → `mailto:hello@simiyon.dev`.
 Voice: technical-dry. Facts only from `C:\projects\resume\resume.tex`, `docs/portfolio-v3-content.md` and each repo's description. Nothing invented (no metrics, testimonials or dates beyond those sources).
 
 ## Screens (1440x900)
