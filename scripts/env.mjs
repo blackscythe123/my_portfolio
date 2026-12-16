@@ -23,7 +23,7 @@ function parseEnvFile(file) {
 export function loadEnv() {
   const file = parseEnvFile(path.join(root, '.env'));
   const get = (k) => (process.env[k] || file[k] || '').trim().replace(/\/+$/, '');
-  const SITE_URL = get('SITE_URL') || 'https://www.simiyonvinscentsamuel.tech';
+  const SITE_URL = get('SITE_URL') || 'https://www.simiyon.dev';
   const BLOG_URL = get('BLOG_URL') || SITE_URL.replace('://www.', '://blog.');
   return { SITE_URL, BLOG_URL };
 }

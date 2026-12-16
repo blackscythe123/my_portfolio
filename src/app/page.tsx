@@ -8,7 +8,7 @@ import {
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.simiyonvinscentsamuel.tech'),
+  metadataBase: new URL('https://www.simiyon.dev'),
 
   title: 'Simiyon Vinscent Samuel | Portfolio',
   description:

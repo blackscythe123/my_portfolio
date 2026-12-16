@@ -15,7 +15,7 @@ Voice: technical-dry. Facts only from `C:\projects\resume\resume.tex`, `docs/por
 | 1 | hero | Full-stack and AI engineer in Chennai; SIH 2024 national finalist | collage: QikSkill (DreamPi) lesson window + small "shipped" card | 1 |
 | 2 | work | Every project in one window | app-frame: list pane = all 16 projects; open pane = one project screenshot | 1 |
 | 3 | shipped | Client and production sites | bento: wide MCME, small CC portal, CIHC, HoneyLedge, Thamarai (screenshots in panels) | 2 (g2) |
-| 4 | platform | The GitHub profile platform: 5 Vercel services on *.simiyonvinscentsamuel.tech, Upstash Redis, VS Code extension, GitHub Actions | diagram card with pulses; dark-band (`ground-inverse`), moment `line-carries-colour` | 1 |
+| 4 | platform | The GitHub profile platform: 5 Vercel services on *.simiyon.dev, Upstash Redis, VS Code extension, GitHub Actions | diagram card with pulses; dark-band (`ground-inverse`), moment `line-carries-colour` | 1 |
 | 5 | hackathons | FarmLedge, Crime Intelligence System, FlashBook + awards line | three `card--open span-4` with UI fragments | 1 |
 | 6 | open-source | Voxa, LeetCode card, unfuck-android, Chillz IPTV | features-2x2: fragments/screenshots | 2 (g2) |
 | 7 | about | Experience, education, research, CTF | `.rows` list (the one calm, picture-less section) | 1 |

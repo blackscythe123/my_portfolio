@@ -6,11 +6,11 @@ export const metadata = {
   openGraph: {
     title: "Simiyon Portfolio",
     description: "I build intelligent systems at the intersection of automation, web3, and full-stack development.",
-    url: "https://www.simiyonvinscentsamuel.tech/preview",
+    url: "https://www.simiyon.dev/preview",
     siteName: "Simiyon Portfolio",
     images: [
       {
-        url: "https://www.simiyonvinscentsamuel.tech/thumbnail.png",
+        url: "https://www.simiyon.dev/thumbnail.png",
         width: 1200,
         height: 630,
         alt: "Simiyon Portfolio Preview",
@@ -22,7 +22,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Simiyon Portfolio",
     description: "I build intelligent systems at the intersection of automation, web3, and full-stack development.",
-    images: ["https://www.simiyonvinscentsamuel.tech/thumbnail.png"],
+    images: ["https://www.simiyon.dev/thumbnail.png"],
   },
 };
 
